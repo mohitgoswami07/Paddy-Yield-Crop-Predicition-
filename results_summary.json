@@ -1,0 +1,19 @@
+{
+  "original_rows": 2789,
+  "columns": 45,
+  "duplicates_removed": 451,
+  "missing_cells": 0,
+  "rows_after_cleaning": 2338,
+  "target": "Paddy yield(in Kg)",
+  "train_rows": 1870,
+  "comparison_rows": 468,
+  "selected_model": "Gradient Boosting",
+  "comparison_metrics": {
+    "Model": "Gradient Boosting",
+    "Test MAE (kg)": 663.2012008728814,
+    "Test MSE (kg^2)": 882901.3124347194,
+    "Test RMSE (kg)": 939.6282841819522,
+    "Test R2": 0.989686931844924
+  },
+  "limitation": "Comparison partition was used for model selection; independent validation required."
+}
